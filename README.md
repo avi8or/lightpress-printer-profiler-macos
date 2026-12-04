@@ -2,6 +2,10 @@
 
 Lightpress Printer Profiler is a native macOS front end for Graeme Gill’s ArgyllCMS. We built the graphical interface and project workflow for RGB printer profiling. ArgyllCMS is the profiling engine. It generates the test charts, drives the measuring instruments, processes the readings, and builds the ICC profiles.
 
+**[Download for Mac](https://github.com/avi8or/lightpress-printer-profiler-macos/releases/download/v0.1/Lightpress-Printer-Profiler-v0.1-macOS-universal.zip)**
+
+Signed and notarized. Requires macOS 15 or later on Apple silicon or Intel.
+
 **ArgyllCMS is a required dependency for printer profiling.** Install it separately before using the profiling tools. [Install ArgyllCMS on macOS](https://www.argyllcms.com/doc/Installing_OSX.html)
 
 Thank you, Graeme, for creating and maintaining ArgyllCMS. If you find this app useful, please consider supporting the work it relies on. [Donate on the ArgyllCMS website](https://www.argyllcms.com/#:~:text=Your%20continued%20support%20is%20important.)
