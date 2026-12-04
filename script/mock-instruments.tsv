@@ -1,0 +1,24 @@
+# The instruments the stand-ins can imitate: every reflective instrument ArgyllCMS 3.5.0 reads printer charts with.
+# mock-chartread.sh, mock-spotread.sh and the app's Settings all read this file.
+#
+# Tab-separated: id, name, reads, filters, spectral, calibration, banner
+#   reads        how chartread reads a chart with it: strip, patch (one patch at a time) or xy (a table reads the sheet)
+#   filters      the -F letters it accepts: n (M0), 5 (M1), u (M2), p (M3). Any other is refused.
+#   spectral     yes, or no for a colorimeter
+#   calibration  the first line of its calibration request
+#   banner       what it prints about itself under -v, lines separated by |. Empty when its driver prints nothing.
+# Only the line formats come from the programs. Serial numbers and every other value are made up.
+dtp20	X-Rite DTP20	strip	n	yes	Click the instrument on its reflective white reference 0000000,
+dtp22	X-Rite DTP22	patch	n	yes	Place the instrument on its reflective white reference S/N 0000000,
+dtp41	X-Rite DTP41	strip	n	yes	Do a reflective white calibration,
+dtp41t	X-Rite DTP41T	strip	n	yes	Do a reflective white calibration,
+dtp51	X-Rite DTP51	strip	n	no	Do a reflective white calibration,
+spectrolino	GretagMacbeth Spectrolino	patch	nup	yes	Place the instrument on its reflective white reference S/N 0000000,	Device:     Spectrolino|Serial No:  0|Part No:    00.00.00|Prod Date:  1/1/2000|SW Version: 0.00
+spectroscan	GretagMacbeth SpectroScan	xy	nup	yes	Place the instrument on its reflective white reference S/N 0000000,	Device:     SpectroScan|Serial No:  0|Part No:    00.00.00|Prod Date:  1/1/2000|SW Version: 0.00
+spectroscant	GretagMacbeth SpectroScanT	xy	nup	yes	Place the instrument on its reflective white reference S/N 0000000,	Device:     SpectroScanT|Serial No:  0|Part No:    00.00.00|Prod Date:  1/1/2000|SW Version: 0.00
+i1pro	GretagMacbeth i1 Pro	strip	n	yes	Place the instrument on its reflective white reference S/N 0000000,	Instrument Type:   GretagMacbeth i1 Pro|Serial Number:     0000000|Firmware version:  0|CPLD version:      0|Date manufactured: 1-1-2000|U.V. filter ?:     No|Measure Ambient ?: Yes
+i1pro2	X-Rite i1 Pro 2	strip	n	yes	Place the instrument on its reflective white reference S/N 0000000,	Instrument Type:   X-Rite i1 Pro 2|Serial Number:     0000000|Firmware version:  0|CPLD version:      0|Chip ID:           00-00000000000000|Date manufactured: 1-1-2000|U.V. filter ?:     No|Measure Ambient ?: Yes
+i1pro3	X-Rite i1 Pro 3	strip	n5u	yes	Place the instrument on its reflective white reference S/N 0000000,	Instrument Type:   X-Rite i1 Pro 3|EE version:        0|Serial Number:     0000000|Firmware version:  0|Chip ID:           00-00000000000000|Date manufactured: 1-1-2000|Aperture:          4.5 mm|Ambient Measurement ?   : Yes|Wavelength Calibration ?: Yes|Zebra Ruler ?           : Yes|Indicator LEDs ?        : Yes|Head Sensor ?           : Yes|Polarized Measurement ? : No
+i1pro3plus	X-Rite i1 Pro 3 Plus	strip	n5up	yes	Place the instrument on its reflective white reference S/N 0000000,	Instrument Type:   X-Rite i1 Pro 3 Plus|EE version:        0|Serial Number:     0000000|Firmware version:  0|Chip ID:           00-00000000000000|Date manufactured: 1-1-2000|Aperture:          8.0 mm|Ambient Measurement ?   : Yes|Wavelength Calibration ?: Yes|Zebra Ruler ?           : Yes|Indicator LEDs ?        : Yes|Head Sensor ?           : Yes|Polarized Measurement ? : Yes
+colormunki	X-Rite ColorMunki	strip	u	yes	Set instrument sensor to calibration position,	Instrument Type:   ColorMunki|Serial Number:     0000000|Firmware version:  0|Chip ID:           00-00000000000000|Version string:    'stand-in'|Calibration Ver.:  0|Production No.:    0
+smcube	SwatchMate Cube	patch	n	no	Place the instrument on its reflective white reference S/N 0000000,

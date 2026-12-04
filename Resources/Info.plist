@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>com.lightpressstudios.printerprofiler</string>
+<key>CFBundleName</key><string>Lightpress Printer Profiler</string>
+<key>CFBundleDisplayName</key><string>Lightpress Printer Profiler</string>
+<key>NSHumanReadableCopyright</key><string>© 2026 Lightpress Studios and contributors. ArgyllCMS is the work of Graeme W. Gill and its contributors.</string>
+<key>CFBundleExecutable</key><string>Lightpress Printer Profiler</string>
+<key>CFBundleIconFile</key><string>AppIcon</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>0.1</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>LSMinimumSystemVersion</key><string>15.0</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>CFBundleDocumentTypes</key><array><dict>
+<key>CFBundleTypeName</key><string>Profiling work</string>
+<key>CFBundleTypeRole</key><string>Viewer</string>
+<key>LSHandlerRank</key><string>Alternate</string>
+<key>CFBundleTypeExtensions</key><array>
+<string>icc</string><string>icm</string><string>ti</string><string>ti1</string><string>ti2</string><string>ti3</string>
+<string>cgats</string><string>cal</string><string>cie</string><string>it8</string><string>csv</string><string>tsv</string>
+<string>tif</string><string>tiff</string><string>txt</string>
+</array></dict><dict>
+<key>CFBundleTypeName</key><string>Profiling folder</string>
+<key>CFBundleTypeRole</key><string>Viewer</string><key>LSHandlerRank</key><string>Alternate</string>
+<key>LSItemContentTypes</key><array><string>public.folder</string><string>com.lightpressstudios.printerprofiler.work</string></array>
+</dict></array>
+<key>UTExportedTypeDeclarations</key><array><dict>
+<key>UTTypeIdentifier</key><string>com.lightpressstudios.printerprofiler.work</string>
+<key>UTTypeDescription</key><string>Lightpress Printer Profiler portable work</string>
+<key>UTTypeConformsTo</key><array><string>com.apple.package</string></array>
+<key>UTTypeTagSpecification</key><dict><key>public.filename-extension</key><array><string>lightpresswork</string></array></dict>
+</dict></array>
+</dict></plist>

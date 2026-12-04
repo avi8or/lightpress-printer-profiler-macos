@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Sources for Lightpress Printer Profiler Help</title>
+  <style>
+    :root { font: 100%/1.55 system-ui, sans-serif; color-scheme: light dark; }
+    body { max-width: 70ch; margin: auto; padding: 2rem 1.25rem 4rem; }
+    h1, h2 { line-height: 1.16; text-wrap: balance; }
+    h1 { font-size: clamp(2rem, 5vw, 3.2rem); margin: .4em 0; }
+    h2 { font-size: 1.5rem; }
+    li { margin: .7rem 0; }
+  </style>
+</head>
+<body><main>
+  <h1>Sources for Lightpress Printer Profiler Help</h1>
+  <h2>Credit and license</h2>
+  <p>Lightpress Printer Profiler is a native macOS interface to Graeme Gill’s ArgyllCMS. ArgyllCMS is the profiling engine and must be installed separately. Its tools generate test charts, drive measuring instruments, process readings, and build ICC profiles. The app adds project histories, records of which sheets were measured, and visual comparisons using Apple ColorSync. <a href="https://www.argyllcms.com/">Graeme Gill’s project</a></p>
+  <p>Thank you, Graeme, for creating and maintaining ArgyllCMS. <a href="https://www.argyllcms.com/#:~:text=Your%20continued%20support%20is%20important.">Donate on the ArgyllCMS website</a></p>
+  <p>Lightpress Printer Profiler is licensed under the GNU Affero General Public License, version 3 only (AGPL-3.0-only). ArgyllCMS has its own copyright and component notices. <a href="LICENSE.txt">Full Lightpress Printer Profiler license</a> · <a href="https://www.argyllcms.com/doc/ArgyllDoc.html">Upstream credits and licenses</a></p>
+  <p>For installation, open <strong>Help → Set Up ArgyllCMS…</strong>. <a href="https://www.argyllcms.com/downloadmac.html">Official macOS downloads</a> · <a href="https://www.argyllcms.com/doc/Installing_OSX.html">Graeme Gill’s installation instructions</a></p>
+  <h2>Profiles, targets and measurement</h2>
+  <ul>
+    <li>The International Color Consortium explains how a media-relative transform accounts for the paper white and why out-of-gamut mapping depends on the transform. See section 3.1 of its <a href="https://www.color.org/getting-started/">introduction to the ICC profile format</a>. Its <a href="https://archive.color.org/files/BlackPointCompensation.pdf#page=6">black point compensation reference</a> describes how shadow values map between profiles.</li>
+    <li>ArgyllCMS describes how to create and print a chart in <a href="https://www.argyllcms.com/doc/Scenarios.html">Typical usage scenarios</a>. Its <a href="https://www.argyllcms.com/doc/targen.html">targen</a> and <a href="https://www.argyllcms.com/doc/printtarg.html">printtarg</a> references document gray steps, target layout and output files.</li>
+    <li>The <a href="https://www.argyllcms.com/doc/chartread.html">chartread reference</a> documents the measurement filters, resuming a scan and writing measurements. The <a href="https://www.argyllcms.com/doc/ti3_format.html">TI3 specification</a> describes the device values, color measurements and optional spectra.</li>
+  </ul>
+  <h2>What the app does</h2>
+  <ul>
+    <li>Project, printer and paper tasks follow the app’s library workflow. The print job record defines the settings and files kept for each sheet.</li>
+    <li>The patch budget and build roles determine the fit, holdout and control counts. The refinement chart uses new recipes, shared controls and optional fresh checks.</li>
+    <li>The scan instructions follow the Stop and Finish commands and resume requirements. Spot Read supplies the shared measurement-mode descriptions and defines which comparisons can be saved.</li>
+    <li>Proof uses separate source and preview samples for pins. Inspect Transition reads each selected original pixel.</li>
+  </ul>
+  <p>The <a href="printed-sheet.html">printed-sheet guide</a> includes the sources for each step and credits for its four original screenshots.</p>
+</main></body></html>

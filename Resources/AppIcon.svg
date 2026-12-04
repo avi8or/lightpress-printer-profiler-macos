@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title">
+  <title id="title">Lightpress Printer Profiler</title>
+  <defs>
+    <rect id="tile" x="100" y="100" width="824" height="824" rx="185"/>
+    <clipPath id="tile-edge"><use xlink:href="#tile"/></clipPath>
+    <linearGradient id="charcoal" x2="0" y2="1">
+      <stop stop-color="#3D3D3A"/>
+      <stop offset="1" stop-color="#1F1F1E"/>
+    </linearGradient>
+    <filter id="tile-shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <path id="repeat-patch" d="M0 -138 138 0 0 138 -138 0Z"/>
+    <path id="swatch" d="M0 -296 138 -158 21 -41 0 -62 -21 -41 -138 -158Z"/>
+    <path id="inner-facet" d="M88 -208 138 -158 21 -41 0 -62 -21 -41 -50 -70Z"/>
+    <path id="outer-facet" d="M-57 -239 0 -296 138 -158 81 -101Z"/>
+    <linearGradient id="recess" x2="0" y2="1">
+      <stop stop-color="#080809"/>
+      <stop offset="1" stop-color="#242222"/>
+    </linearGradient>
+    <!-- Outlines from Montserrat Bold by the Montserrat Project Authors, https://github.com/JulietaUla/Montserrat. -->
+    <path id="letter-l" d="M-44.6 60.9V-60.9H-16.4V37.9H44.6V60.9Z"/>
+    <path id="letter-p" d="M-52.8 60.9V-60.9H-0.1Q16.1 -60.9 28 -55.6Q39.9 -50.3 46.4 -40.4Q52.8 -30.4 52.8 -16.7Q52.8 -3.1 46.4 6.8Q39.9 16.7 28 22Q16.1 27.3 -.1 27.3H-24.6V60.9Z M-24.6 4.4H-1.7Q11.2 4.4 17.7 -1.2Q24.3 -6.8 24.3 -16.7Q24.3 -26.8 17.7 -32.4Q11.2 -37.9 -1.7 -37.9H-24.6Z"/>
+    <g id="initials" fill-rule="evenodd">
+      <use xlink:href="#letter-l" transform="translate(0 -174)"/>
+      <use xlink:href="#letter-p" transform="translate(174 0)"/>
+      <use xlink:href="#letter-p" transform="translate(0 174)"/>
+      <use xlink:href="#letter-p" transform="translate(-174 0)"/>
+    </g>
+  </defs>
+  <use xlink:href="#tile" transform="translate(0 10)" fill="#000" opacity=".31" filter="url(#tile-shadow)"/>
+  <use xlink:href="#tile" fill="url(#charcoal)"/>
+  <g id="patch-grid" clip-path="url(#tile-edge)" opacity=".88">
+    <g transform="translate(512 512)">
+      <g>
+        <use xlink:href="#repeat-patch" x="-158" y="-316" fill="#788458"/>
+        <use xlink:href="#repeat-patch" x="158" y="-316" fill="#9B744C"/>
+        <use xlink:href="#repeat-patch" y="-474" fill="#91606E"/>
+        <use xlink:href="#repeat-patch" x="-316" y="-474" fill="#9B744C"/>
+        <use xlink:href="#repeat-patch" x="316" y="-474" fill="#788458"/>
+      </g>
+      <g transform="rotate(90)">
+        <use xlink:href="#repeat-patch" x="-158" y="-316" fill="#91606E"/>
+        <use xlink:href="#repeat-patch" x="158" y="-316" fill="#775F87"/>
+        <use xlink:href="#repeat-patch" y="-474" fill="#9B744C"/>
+        <use xlink:href="#repeat-patch" x="-316" y="-474" fill="#775F87"/>
+        <use xlink:href="#repeat-patch" x="316" y="-474" fill="#91606E"/>
+      </g>
+      <g transform="rotate(180)">
+        <use xlink:href="#repeat-patch" x="-158" y="-316" fill="#775F87"/>
+        <use xlink:href="#repeat-patch" x="158" y="-316" fill="#527491"/>
+        <use xlink:href="#repeat-patch" y="-474" fill="#528170"/>
+        <use xlink:href="#repeat-patch" x="-316" y="-474" fill="#527491"/>
+        <use xlink:href="#repeat-patch" x="316" y="-474" fill="#775F87"/>
+      </g>
+      <g transform="rotate(270)">
+        <use xlink:href="#repeat-patch" x="-158" y="-316" fill="#527491"/>
+        <use xlink:href="#repeat-patch" x="158" y="-316" fill="#528170"/>
+        <use xlink:href="#repeat-patch" y="-474" fill="#788458"/>
+        <use xlink:href="#repeat-patch" x="-316" y="-474" fill="#528170"/>
+        <use xlink:href="#repeat-patch" x="316" y="-474" fill="#527491"/>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(512 512)">
+    <g>
+      <use xlink:href="#swatch" fill="#F4C430"/>
+      <use xlink:href="#inner-facet" fill="#CE901B"/>
+    </g>
+    <g transform="rotate(90)">
+      <use xlink:href="#swatch" fill="#E64152"/>
+      <use xlink:href="#outer-facet" fill="#B32B49"/>
+    </g>
+    <g transform="rotate(180)">
+      <use xlink:href="#swatch" fill="#7C70EB"/>
+      <use xlink:href="#outer-facet" transform="scale(-1 1)" fill="#5B50AB"/>
+    </g>
+    <g transform="rotate(270)">
+      <use xlink:href="#swatch" fill="#008471"/>
+      <use xlink:href="#outer-facet" transform="scale(-1 1)" fill="#006C60"/>
+    </g>
+    <path id="registration" d="M0 -106V-43M43 0H106M0 43V106M-106 0H-43" fill="none" stroke="#F8F1E6" stroke-width="14"/>
+    <g id="labels">
+      <use id="bevel" xlink:href="#initials" y="4" fill="#FFF5E7" opacity=".32"/>
+      <use xlink:href="#initials" fill="url(#recess)"/>
+    </g>
+  </g>
+</svg>
